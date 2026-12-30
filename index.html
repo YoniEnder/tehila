@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>תהילה מוריוסף, ציירת שמאפרת</title>
+<meta name="description" content="הציורים, הסקצ'בוקים והאיפורים של תהילה מוריוסף. איפור ערב באשקלון והסביבה.">
+<meta property="og:title" content="תהילה מוריוסף, ציירת שמאפרת">
+<meta property="og:description" content="ציורים, סקצ'בוקים ואיפור ערב באשקלון והסביבה.">
+<meta property="og:image" content="https://yoniender.github.io/tehila/img/og.jpg">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#15110f">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karantina:wght@400;700&family=Assistant:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#art">דילוג לתוכן</a>
+
+<header class="top">
+  <a class="name" href="#top">תהילה מוריוסף</a>
+  <nav aria-label="ניווט ראשי">
+    <a href="#art">אומנות</a>
+    <a href="#makeup">איפור</a>
+    <a href="#contact">יצירת קשר</a>
+  </nav>
+</header>
+
+<main id="top">
+  <h1 class="hero" aria-label="ציירת שמאפרת">
+    <a class="half paint" href="#art" aria-label="ציירת, לאומנות">
+      <img src="img/paint-38.webp" alt="" fetchpriority="high">
+      <span>ציירת</span>
+    </a>
+    <a class="half face" href="#makeup" aria-label="שמאפרת, לאיפור">
+      <img src="img/makeup-3.webp" alt="" fetchpriority="high">
+      <span>שמאפרת</span>
+    </a>
+  </h1>
+
+  <section id="art" aria-labelledby="art-h">
+    <div class="wrap intro">
+      <h2 id="art-h">אומנות</h2>
+      <blockquote>”גם אם התוצאה לא תהיה בדיוק מה שדמיינתי, המטרה היא בכל מקרה היצירה.“</blockquote>
+    </div>
+    <div id="paintings" class="rows"></div>
+
+    <div class="ink">
+      <div class="wrap intro">
+        <h3>אינקטובר</h3>
+        <p>מילה אחת ביום, ציור אחד בדיו, 31 ימים בלי לדלג. הנה חלק מהם.</p>
+      </div>
+      <div id="ink"></div>
+    </div>
+
+    <div class="books">
+      <div class="wrap intro">
+        <h3>מתוך הסקצ'בוק</h3>
+        <div class="arrows">
+          <button type="button" id="book-prev" aria-label="הקודם">→</button>
+          <button type="button" id="book-next" aria-label="הבא">←</button>
+        </div>
+      </div>
+      <div id="books" tabindex="0" role="group" aria-label="עמודים מהסקצ'בוק, גלילה לצדדים"></div>
+    </div>
+
+    <div class="wear">
+      <div class="wear-text">
+        <h3>ציור על בגדים</h3>
+        <p>כריש, חולצה לבנה וטוש שחור. אחת מהחולצות האלה הוזמנה במיוחד ליום הראשון ללימודים.</p>
+        <p class="aside">עברה בהצלחה גם את מבחן הכביסה העדינה.</p>
+      </div>
+      <div id="wear"></div>
+    </div>
+  </section>
+
+  <section id="makeup" aria-labelledby="makeup-h">
+    <div class="lead">
+      <div id="makeup-lead"></div>
+      <div class="lead-text">
+        <h2 id="makeup-h">איפור</h2>
+        <p class="big">מבחינתי אני מציירת.</p>
+        <p>איפור ערב באשקלון והסביבה. האומנות שלי, עכשיו גם בלוק שלך.</p>
+        <a class="cta" href="https://ig.me/m/tehila_moryosef" target="_blank" rel="noopener">לשריון תאריך</a>
+      </div>
+    </div>
+    <div id="looks" class="rows"></div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-h">
+    <img src="img/studio-86.webp" alt="תהילה מציירת על קנבס בסטודיו הביתי" loading="lazy">
+    <div>
+      <h2 id="contact-h">בואי נדבר</h2>
+      <p>לאיפור לאירוע או לחולצה מצוירת, הכי פשוט לשלוח לי הודעה באינסטגרם.</p>
+      <a class="cta" href="https://ig.me/m/tehila_moryosef" target="_blank" rel="noopener">שליחת הודעה</a>
+      <a class="plain" href="https://www.instagram.com/tehila_moryosef/" target="_blank" rel="noopener" dir="ltr">@tehila_moryosef</a>
+    </div>
+  </section>
+</main>
+
+<footer>© תהילה מוריוסף.</footer>
+
+<dialog id="viewer" aria-label="תצוגה מוגדלת">
+  <button type="button" id="v-close" aria-label="סגירה">✕</button>
+  <button type="button" id="v-prev" aria-label="הקודם">→</button>
+  <figure>
+    <img id="v-img" alt="">
+    <figcaption><span id="v-cap"></span> <a id="v-link" target="_blank" rel="noopener">לפוסט באינסטגרם</a></figcaption>
+  </figure>
+  <button type="button" id="v-next" aria-label="הבא">←</button>
+</dialog>
+
+<script src="works.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
